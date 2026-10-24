@@ -16,7 +16,7 @@ def scan_cmd(
     output: str = typer.Option("text", "--output", "-o", help="Output format: text or json"),
 ) -> None:
     report = scan(path)
-    unused = ProjectReport.candidate_unused(report)
+    unused = ProjectReport.candidate_unused  # property access
     if output == "json":
         typer.echo(format_json(report))
     else:
@@ -25,4 +25,8 @@ def scan_cmd(
 
 
 def main(argv: Sequence[str] | None = None) -> int:
-    app.main(args=argv)
+    app(prog_name="pydeptrack", args=argv)
+
+
+if __name__ == "__main__":
+    main()

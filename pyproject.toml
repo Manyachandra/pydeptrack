@@ -9,7 +9,7 @@ description = "Scan Python repositories for direct import usage and report unuse
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.10"
-authors = [{ name = "ProjectCreationAgent" }]
+authors = [{ name = "Manya chandra", email = "132090383+Manyachandra@users.noreply.github.com" }]
 classifiers = [
     "Development Status :: 4 - Beta",
     "Intended Audience :: Developers",

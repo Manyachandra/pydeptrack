@@ -34,6 +34,9 @@ pydeptrack . --output json
 
 # CLI entrypoint source install
 PYTHONPATH=src python -m pydeptrack.cli .
+
+# Module-level entry point (python -m)
+python -m pydeptrack.cli .
 ```
 
 ## Output behavior
